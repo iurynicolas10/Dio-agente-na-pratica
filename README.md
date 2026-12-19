@@ -78,20 +78,23 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="797" height="523" alt="image" src="https://github.com/user-attachments/assets/1165af1f-89ad-46a8-b091-0fa713e84c05" />
+
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="900" height="832" alt="image" src="https://github.com/user-attachments/assets/ae5d8720-27f9-4fb8-9e64-3f7f514d0d1a" />
+
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="840" height="519" alt="image" src="https://github.com/user-attachments/assets/af5c2824-beca-4638-80db-f5296b124236" />
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="838" height="983" alt="image" src="https://github.com/user-attachments/assets/d6dcc5d7-b734-4c15-9295-6040c6b49cf3" />
+
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi muito legal ver na prática a diferença entre um chatbot comum e um agente rodando dentro de um harness com o arquivo AGENTS.md. O DIO Agent entendeu o meu momento de transição para TI e meus estudos em Python e IA, ajudando a destravar dúvidas sem entregar tudo pronto de bandeja. Mesmo sendo minha primeira experiência configurando esse tipo de ambiente, o processo foi bem tranquilo e já me deixou um agente pronto para acompanhar meus próximos projetos e estudos.
